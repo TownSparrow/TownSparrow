@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey, how's it going? 👋
 
-<!--
-**TownSparrow/TownSparrow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is **Leonid "TownSparrow"**. I'm Level Designer and sometimes work with some code stuff ✨
 
-Here are some ideas to get you started:
+Here are some facts about me:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Career
+### Currently 
+- Level Designer in Shikami Indie Game Studio
+### Previously
+- Project Manager, Technical Designer, Level Designer and Sound Designer in QuantEn Indie Game Studio
+- Laboratory assistant in SMTU
+## 🌱 Education
+- Bachelor's Degree (2020-2024): Saint-Petersburg State Marine Technical University. Informatics and computer technologies
+- Masters's Degree (in progress): ITMO University. Technologies of computer games development.
+## 🔭 Research Interests
+### Fields
+- Large Language Models
+- Small Language Models
+- RAG
+- Game Development Technologies
+- Documents Automatization
+### Current tasks and interests
+- Development of chunks' adaptive swopping and relevant ranking algorithm for small language models
+- LLM-tools for improving game design production processes
+## 👯 Would like to collaborate with
+- Level Designers
+- Game Designers
+- Business Development
+- 3D Artists
+## 🤔 Would like to get the help from
+- AI-researchers (LLM, SLM, RAG, Graphs)
+- Level Designers (Concepts of design, metrics and useful tips for improving work time)
+- Game Desginers (Game design concept, writing documentation, tips for looking the refs and etc.)
+- Business Development (Analytics of game industry, analyze the refs, making pipelines for monetization and etc.)
+## ⚡ Portolio
+- (hidden projects, in future gonna be some links)
+## 💬 Contacts
+- LinkedIn: https://linkedin.com/in/townsparrow
+- Telegram: https://t.me/townsparrow
