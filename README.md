@@ -9,7 +9,6 @@ Here are some facts about me:
 - Level Designer / Level Artist in Shikami Indie Game Studio
 ### Previously
 - Laboratory assistant in SMTU
-- Project Manager, Technical Designer, Level Designer and Sound Designer in QuantEn Indie Game Studio
 ## 🌱 Education
 - Bachelor's Degree (2020-2024): Saint-Petersburg State Marine Technical University. Informatics and computer technologies
 - Masters's Degree (in progress): ITMO University. Technologies of computer games development.
