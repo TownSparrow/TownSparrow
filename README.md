@@ -11,7 +11,7 @@ Here are some facts about me:
 - Laboratory assistant in SMTU
 ## 🌱 Education
 - Bachelor's Degree (2020-2024): Saint-Petersburg State Marine Technical University. Informatics and computer technologies
-- Masters's Degree (in progress): ITMO University. Technologies of computer games development.
+- Masters's Degree (2024-2026): ITMO University. Technologies of computer games development.
 ## 🔭 Research Interests
 ### Fields
 - Large Language Models
@@ -20,20 +20,21 @@ Here are some facts about me:
 - Game Development Technologies
 - Documents Automatization
 ### Current tasks and interests
-- Development of chunks' adaptive swopping and relevant ranking algorithm for small language models
-- LLM-tools for improving game design production processes
+- LLM-tools for improving game design production processes and business anaylysis
+- Engine-in tools for level design and art processes
 ## 👯 Would like to collaborate with
 - Level Designers
 - Game Designers
+- Tech Artists
 - Business Development
 - 3D Artists
 ## 🤔 Would like to get the help from
-- AI-researchers (LLM, SLM, RAG, Graphs)
-- Level Designers (Concepts of design, metrics and useful tips for improving work time)
+- AI-researchers (LLM, SLM, RAG, Graphs, AI-tools development)
+- Level Designers (Concepts of design, metrics and useful tips for improving work time, portfolio packing)
 - Game Desginers (Game design concept, writing documentation, tips for looking the refs and etc.)
 - Business Development (Analytics of game industry, analyze the refs, making pipelines for monetization and etc.)
 ## ⚡ Portolio
-- (hidden projects, in future gonna be some links)
+- [Broken Horror Anthology (Games "Holy Xmas!" and "Artificial Selection Exam")](https://store.steampowered.com/app/4181790/Broken_Horror_Anthology/)
 ## 💬 Contacts
-- LinkedIn: https://linkedin.com/in/townsparrow
-- Telegram: https://t.me/townsparrow
+- [LinkedIn](https://linkedin.com/in/townsparrow) 
+- [Telegram](https://t.me/townsparrow)
