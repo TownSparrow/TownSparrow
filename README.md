@@ -6,7 +6,7 @@ Here are some facts about me:
 
 ## 💼 Career
 ### Currently 
-- Level Designer / Level Artist in Shikami Indie Game Studio
+- Level Designer / Level Artist in SHIKAMI Indie Game Studio
 ### Previously
 - Laboratory assistant in SMTU
 ## 🌱 Education
