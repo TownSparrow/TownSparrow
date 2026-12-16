@@ -6,22 +6,23 @@ Here are some facts about me:
 
 ## 💼 Career
 ### Currently 
-- Level Designer / Level Artist in SHIKAMI Indie Game Studio
+- Level Designer at NDA
+- Teaching Assistant at ITMO University
 ### Previously
-- Laboratory assistant in SMTU
+- Art Director / Level Designer / Level Artist / Tech Artist at SHIKAMI Indie Game Studio
+- Laboratory assistant at SMTU
 ## 🌱 Education
 - Bachelor's Degree (2020-2024): Saint-Petersburg State Marine Technical University. Informatics and computer technologies
 - Masters's Degree (2024-2026): ITMO University. Technologies of computer games development.
 ## 🔭 Research Interests
 ### Fields
+- Automated Production Pipelines in Game Development
 - Large Language Models
 - Small Language Models
-- RAG
 - Game Development Technologies
-- Documents Automatization
 ### Current tasks and interests
-- LLM-tools for improving game design production processes and business anaylysis
-- Engine-in tools for level design and art processes
+- Tools for level design and art process improvements
+- LLM-tools for improving game design production processes and business analysis
 ## 👯 Would like to collaborate with
 - Level Designers
 - Game Designers
